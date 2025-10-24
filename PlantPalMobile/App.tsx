@@ -11,6 +11,7 @@ import ScanPage from "./pages/ScanPage";
 import SignUp from "./pages/SignUp";
 import Profile from "./pages/Profile";
 import EditProfile from "./pages/EditProfile";
+import JournalPage from "./pages/JournalPage";
 
 // ✅ AuthContext
 import { AuthProvider, useAuth } from "./src/contexts/AuthContext";
@@ -21,6 +22,7 @@ export type RootStackParamList = {
   SignUp: undefined;
   Profile: undefined;
   EditProfile: undefined;
+  Journal: undefined;
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -44,6 +46,7 @@ function AppNavigator() {
           <Stack.Screen name="Scan" component={ScanPage} />
           <Stack.Screen name="Profile" component={Profile} />
           <Stack.Screen name="EditProfile" component={EditProfile} />
+          <Stack.Screen name="Journal" component={JournalPage} />
         </>
       ) : (
         <>

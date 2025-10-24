@@ -165,7 +165,7 @@ export default function ScanPage() {
             />
           </TouchableOpacity>
 
-          <TouchableOpacity>
+          <TouchableOpacity onPress={() => navigation.navigate("Journal")}>
             <Image
               source={require("../assets/journal-icon.png")}
               style={styles.journalIcon}
